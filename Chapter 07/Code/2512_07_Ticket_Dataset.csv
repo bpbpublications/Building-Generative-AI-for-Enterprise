@@ -1,0 +1,21 @@
+ID,Title,Description,Module,Resolution
+1,Task not saving,User reports that tasks are not saving after creation.,Task Management,Clear browser cache or update to the latest version.
+2,Can’t invite new team member,Invitation email not received by new member.,User Management,Ask user to check spam; re-send invitation.
+3,Subtasks not appearing,Subtasks created yesterday are missing today.,Task Hierarchy,Confirm user is viewing the correct project. Refresh page.
+4,Recurring tasks duplicate,Recurring tasks are being duplicated every day.,Automation,Bug fix applied in release v2.3. Ask user to update.
+5,Mobile app crashes,App crashes on Android when opening calendar.,Mobile App,Update to latest app version. Crash fixed in v5.4.
+6,Comments not saving,Comments disappear after typing and pressing Enter.,Collaboration,Issue caused by browser extension conflict. Disable extensions.
+7,Gantt chart not loading,Gantt view is stuck with loading spinner.,Timeline View,Backend latency resolved. Ask user to refresh and retry.
+8,Notifications delayed,Users receive notifications 30–45 minutes late.,Notifications,Known delay on AWS queue; resolved by infra team.
+9,Task assignee removed,Assignees get unassigned after syncing with Google Calendar.,Calendar Sync,Fixed in connector update v1.2. Reauthorize integration.
+10,Files not uploading,File uploads fail with timeout error.,File Management,Temporary server issue. Retry after 10 minutes.
+11,Task IDs missing,Tasks do not show IDs unless opened individually.,Task View,Enable “Show Task IDs” in workspace settings.
+12,Kanban columns missing,Some columns are hidden after workspace update.,Board View,Columns set to hidden by new default. Manually restore.
+13,Password reset email not received,User cannot reset password due to missing email.,Authentication,Delay due to mail provider outage. Retry after 1 hour.
+14,Project archived automatically,Project moved to archive without user action.,Project Lifecycle,Automation rule misfire. Disabled and rolled back.
+15,Exported CSV shows wrong dates,Exported report has mismatched due dates.,Reporting,Export bug fixed in backend patch v2.1.
+16,Task reminders not firing,Users not getting task due reminders.,Notifications,Ensure reminders are enabled in notification settings.
+17,Can't link tasks across projects,Linking tasks between projects fails silently.,Cross-project Links,Permissions missing in destination project. Add access.
+18,Workspace logo not updating,New logo not reflected after upload.,Branding Settings,Clear cache or re-upload in supported format.
+19,Activity log empty,Recent activity not shown in project log.,Audit Trail,Logs delayed due to indexing. Now resolved.
+20,Tasks duplicated on import,Tasks appear twice when importing from Excel.,Import Tool,Confirm headers match template. Use deduplication option.
